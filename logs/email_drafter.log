@@ -1,0 +1,11 @@
+2026-03-19 22:33:47,957 [INFO] Created default blocklist at config/email_drafter_blocklist.json
+2026-03-19 22:34:56,249 [ERROR] LLM draft generation failed: model 'phi3:instruct' not found (status code: 404)
+2026-03-19 22:34:56,251 [INFO] Pending draft saved
+2026-03-19 22:53:52,638 [ERROR] llm_extract_email_intent failed: model 'phi3:instruct' not found (status code: 404)
+2026-03-19 22:53:52,644 [ERROR] LLM draft generation failed: model 'phi3:instruct' not found (status code: 404)
+2026-03-19 22:53:52,645 [INFO] Pending draft saved
+2026-03-19 22:58:11,572 [INFO] LLM extracted intent: {'to': 'andrewmawandad@gmail.com', 'subject': '', 'key_points': 'Write a joke'}
+2026-03-19 22:58:28,240 [INFO] LLM generated draft (740 chars)
+2026-03-19 22:58:28,241 [INFO] Pending draft saved
+2026-03-19 22:59:10,021 [INFO] Email sent → andrewmawandad@gmail.com | Subject: Write a joke
+2026-03-19 22:59:10,022 [INFO] Pending draft cleared

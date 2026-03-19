@@ -1,0 +1,14 @@
+{
+    "title": "File_Organiser",
+    "description": "Organises files in a folder by sorting them into subfolders by type",
+    "keywords": [
+        "organise", "organize", "sort files", "clean up",
+        "tidy", "files", "downloads", "folder", "archive",
+        "move files", "file management"
+    ],
+    "script": "run.py",
+    "requires_approval": false,
+    "parameters": {
+        "target_folder": "optional - which folder to organise"
+    }
+}

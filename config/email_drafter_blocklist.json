@@ -1,0 +1,20 @@
+{
+    "description": "Emails from these addresses or domains will never be auto-drafted for. Prometheus will always ask before proceeding.",
+    "blocked_addresses": [
+        "noreply@",
+        "no-reply@",
+        "donotreply@",
+        "mailer-daemon@",
+        "notifications@",
+        "newsletter@",
+        "unsubscribe@",
+        "bounce@",
+        "alerts@"
+    ],
+    "blocked_domains": [
+        "marketing.",
+        "promo.",
+        "spam."
+    ],
+    "note": "Add full addresses like 'someone@example.com' or domain fragments like '@example.com'"
+}

@@ -1,0 +1,52 @@
+# ============================================================
+# Prometheus v1 — .gitignore
+# ============================================================
+
+# Credentials and secrets — NEVER commit these
+.env
+config/secrets.enc
+config/master.key
+config/*.key
+config/*.enc
+
+# Python virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Logs
+logs/
+*.log
+
+# Local knowledge base and email data
+knowledge/email_attachments/
+knowledge/email_drafts/pending_draft.json
+
+# Task database (local state)
+prometheus_tasks.db
+
+# Windows artifacts
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# OS files
+.DS_Store

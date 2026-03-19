@@ -1,0 +1,31 @@
+{
+    "name": "email_drafter",
+    "version": "1.0.0",
+    "description": "Drafts fresh emails or replies to existing ones using AI. Always asks for approval before sending. You accept, deny, or edit.",
+    "triggers": [
+        "draft email",
+        "write email",
+        "compose email",
+        "send email",
+        "new email",
+        "email to",
+        "write a message to",
+        "draft a message",
+        "compose a message",
+        "send a message to",
+        "prepare email",
+        "create email",
+        "reply to email",
+        "reply to",
+        "respond to email",
+        "respond to",
+        "answer email",
+        "follow up",
+        "follow up email",
+        "draft reply",
+        "write reply",
+        "email reply"
+    ],
+    "author": "Prometheus v1",
+    "requires_env": ["EMAIL_ADDRESS", "EMAIL_APP_PASSWORD", "OLLAMA_MODEL"]
+}
