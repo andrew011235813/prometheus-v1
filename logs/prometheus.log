@@ -49526,3 +49526,252 @@ telegram.error.TimedOut: Timed out
 2026-03-19 22:59:46,889 [INFO] Application is stopping. This might take a moment.
 2026-03-19 22:59:46,891 [INFO] Scheduler has been shut down
 2026-03-19 22:59:46,914 [INFO] Application.stop() complete
+2026-03-19 23:23:37,256 [INFO] ==================================================
+2026-03-19 23:23:37,257 [INFO] PROMETHEUS v1 STARTING...
+2026-03-19 23:23:37,257 [INFO] ==================================================
+2026-03-19 23:23:37,257 [INFO] Configuration loaded OK
+2026-03-19 23:23:37,258 [INFO] Task queue initialised OK
+2026-03-19 23:23:37,258 [INFO] Task queue ready
+2026-03-19 23:23:37,258 [INFO] Fire stolen. Gods angry. We don't care.
+2026-03-19 23:23:37,258 [INFO] ==================================================
+2026-03-19 23:23:37,258 [INFO] Building Telegram application...
+2026-03-19 23:23:37,644 [INFO] Prometheus is listening on Telegram.
+2026-03-19 23:23:39,469 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getMe "HTTP/1.1 200 OK"
+2026-03-19 23:23:39,698 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/deleteWebhook "HTTP/1.1 200 OK"
+2026-03-19 23:23:39,701 [INFO] Scheduler started
+2026-03-19 23:23:39,702 [INFO] Application started
+2026-03-19 23:23:51,537 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:24:01,763 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:24:11,989 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:24:22,231 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:24:32,488 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:24:42,735 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:24:53,455 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:25:03,684 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:25:13,927 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:25:24,613 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:25:34,827 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:25:45,045 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:25:55,286 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:26:05,516 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:26:15,746 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:26:25,990 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:26:36,238 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:26:46,455 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:26:56,764 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:27:07,011 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:27:17,442 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:27:28,053 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:27:38,818 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:27:49,052 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:27:59,327 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:28:09,563 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:28:19,803 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:28:30,039 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:28:40,287 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:28:50,516 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:29:00,762 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:29:11,040 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:29:21,429 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:29:31,644 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:29:41,876 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:29:52,164 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:30:02,854 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:30:13,076 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:30:23,778 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:30:34,000 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:30:44,377 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:30:54,595 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:31:04,834 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:31:15,072 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:31:25,289 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:31:35,528 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:31:45,760 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:31:55,984 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:32:06,215 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:32:16,463 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:32:27,176 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:32:37,401 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:32:47,633 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:32:57,869 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:33:08,095 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:33:18,326 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:33:28,575 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:33:39,001 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:33:49,223 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:33:59,453 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:34:09,670 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:34:19,898 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:34:30,140 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:34:40,366 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:34:50,620 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:35:00,837 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:35:11,075 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:35:21,313 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:35:31,555 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:35:41,800 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:35:52,025 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:36:02,256 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:36:12,496 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:36:22,726 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:36:32,953 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:36:43,175 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:36:53,396 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:37:03,621 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:37:14,017 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:37:24,237 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:37:34,456 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:37:44,681 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:37:54,913 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:38:05,148 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:38:15,376 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:38:25,608 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:38:35,840 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:38:46,079 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:38:56,312 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:39:06,601 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:39:16,840 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:39:27,058 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:39:37,456 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:39:48,158 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:39:58,380 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:40:08,614 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:40:18,890 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:40:29,166 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:40:39,413 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:40:49,637 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:41:01,559 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:41:11,800 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:41:22,260 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:41:32,724 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:41:42,972 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:41:53,198 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:42:03,466 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:42:13,708 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:42:24,394 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:42:34,610 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:42:45,102 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:42:55,453 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:43:05,688 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:43:15,917 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:43:26,152 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:43:36,391 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:43:46,712 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:43:56,931 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:44:07,172 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:44:17,448 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:44:27,677 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:44:37,897 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:44:48,139 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:44:58,360 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:45:08,825 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:45:19,126 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:45:29,346 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:45:39,571 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:45:50,493 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:46:00,726 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:46:10,999 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:46:21,375 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:46:31,628 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:46:41,964 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:46:52,179 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:47:02,400 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:47:12,696 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:47:23,016 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:47:33,259 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:47:43,500 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:47:53,759 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:48:03,997 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:48:14,262 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:48:24,598 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:48:34,823 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:48:45,107 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:48:55,461 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:49:05,749 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:49:15,995 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:49:26,271 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:49:36,588 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:49:46,840 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:49:57,111 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:50:07,379 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:50:17,858 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:50:28,077 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:50:38,304 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:50:48,537 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:50:58,872 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:51:09,140 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:51:19,357 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:51:29,585 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:51:39,813 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:51:50,043 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:52:00,266 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:52:10,506 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:52:21,346 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:52:31,953 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:52:42,207 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:52:52,448 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:53:02,667 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:53:12,996 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:53:23,717 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:53:33,945 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:53:44,203 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:53:54,473 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:54:04,743 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:54:14,981 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:54:25,206 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:54:34,650 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 200 OK"
+2026-03-19 23:54:35,131 [INFO] HTTP Request: POST https://api.telegram.org/bot8376173322:AAHU6S7XF1dTjxyCppxpuYecgzPmwc7nDVE/getUpdates "HTTP/1.1 401 Unauthorized"
+2026-03-19 23:54:35,138 [ERROR] Network Retry Loop (Polling Updates): Invalid token. Aborting retry loop.
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Prometheus\venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\Users\User\Desktop\Prometheus\venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\User\Desktop\Prometheus\venv\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\Prometheus\venv\Lib\site-packages\telegram\ext\_extbot.py", line 671, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\Prometheus\venv\Lib\site-packages\telegram\_bot.py", line 4860, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\Users\User\Desktop\Prometheus\venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\Prometheus\venv\Lib\site-packages\telegram\ext\_extbot.py", line 369, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\Prometheus\venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\Prometheus\venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\Prometheus\venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.InvalidToken: Unauthorized
+2026-03-20 11:08:04,484 [ERROR] Task was destroyed but it is pending!
+task: <Task pending name='Application:8376173322:update_fetcher' coro=<Application._update_fetcher() running at C:\Users\User\Desktop\Prometheus\venv\Lib\site-packages\telegram\ext\_application.py:1233> wait_for=<Future pending cb=[Task.task_wakeup()]>>
